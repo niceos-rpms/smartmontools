@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.smartmontools.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "smartmontools",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "smartmontools"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "7.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "1be90b9b3144d88b9bd1587a24618c951cc438a0eb4709290e9dbabdad72a15d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "1bd8dbf3fc773bfff0f3834ca601a0233fc243079a6bbeb9e37f2aad58abbe64"
+        }
+      ],
+      "purl": "pkg:rpm/smartmontools@7.5-1",
+      "type": "library",
+      "version": "7.5-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "690b83ca331378da9ea0d9d61008c4b22dde391387b9bbad7f29387f2595f76e"
+        }
+      ],
+      "name": "smartmontools-7.5.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://downloads.sourceforge.net/smartmontools/smartmontools-7.5.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "smartmontools-7.5.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.smartmontools.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "smartmontools",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "smartmontools"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "7.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "1be90b9b3144d88b9bd1587a24618c951cc438a0eb4709290e9dbabdad72a15d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "1bd8dbf3fc773bfff0f3834ca601a0233fc243079a6bbeb9e37f2aad58abbe64"
+        }
+      ],
+      "purl": "pkg:rpm/smartmontools@7.5-1",
+      "type": "library",
+      "version": "7.5-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

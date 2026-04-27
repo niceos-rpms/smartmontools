@@ -1,0 +1,95 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:smartmontools:smartmontools:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "Requires": [
+      "smartmontools = 7.5-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/smartmontools@7.5-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "1bd8dbf3fc773bfff0f3834ca601a0233fc243079a6bbeb9e37f2aad58abbe64",
+  "metadata_format": 2,
+  "package_dir": "smartmontools",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/smartmontools.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "smartmontools-7.5.tar.gz",
+        "gost12": "24136037a292a678c7fb27bad4aa532bda7473f02553d0090335bb5f690fd9e4",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "smartmontools-7.5.tar.gz",
+        "remote_url": "https://downloads.sourceforge.net/smartmontools/smartmontools-7.5.tar.gz",
+        "sha256": "690b83ca331378da9ea0d9d61008c4b22dde391387b9bbad7f29387f2595f76e",
+        "size": 1122317,
+        "token": "https://downloads.sourceforge.net/smartmontools/smartmontools-7.5.tar.gz",
+        "wanted": "smartmontools-7.5.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "7.5-1",
+    "gost12": "165c043a29b47fa1c7e5ae702f6b4e72e9ed949b65959a4f9e3b561d2e48de15",
+    "license": "GPL-2.0-only",
+    "name_tag": "smartmontools",
+    "preprocessed_sha256": "942d47b59a7205ed4066be5251166e09be944164465438583939c5042e6fb3b8",
+    "release": "1",
+    "sha256": "1be90b9b3144d88b9bd1587a24618c951cc438a0eb4709290e9dbabdad72a15d",
+    "summary": "Control and monitoring of hard disk health",
+    "url": "https://www.smartmontools.org/",
+    "version": "7.5"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "downloads.sourceforge.net",
+      "www.smartmontools.org"
+    ]
+  }
+}

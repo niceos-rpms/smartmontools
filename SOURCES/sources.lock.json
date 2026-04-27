@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "smartmontools-7.5.tar.gz",
+      "gost12": "24136037a292a678c7fb27bad4aa532bda7473f02553d0090335bb5f690fd9e4",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "smartmontools-7.5.tar.gz",
+      "remote_url": "https://downloads.sourceforge.net/smartmontools/smartmontools-7.5.tar.gz",
+      "sha256": "690b83ca331378da9ea0d9d61008c4b22dde391387b9bbad7f29387f2595f76e",
+      "size": 1122317,
+      "token": "https://downloads.sourceforge.net/smartmontools/smartmontools-7.5.tar.gz",
+      "wanted": "smartmontools-7.5.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "smartmontools",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "7.5-1",
+    "name": "smartmontools",
+    "release": "1",
+    "version": "7.5"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "smartmontools.spec",
+    "gost12": "165c043a29b47fa1c7e5ae702f6b4e72e9ed949b65959a4f9e3b561d2e48de15",
+    "preprocessed_sha256": "942d47b59a7205ed4066be5251166e09be944164465438583939c5042e6fb3b8",
+    "sha256": "1be90b9b3144d88b9bd1587a24618c951cc438a0eb4709290e9dbabdad72a15d"
+  }
+}
